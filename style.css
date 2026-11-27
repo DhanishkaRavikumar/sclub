@@ -1,0 +1,24 @@
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif;scroll-behavior:smooth}
+body{background:#f4f7fb;color:#222}
+header{background:#101d35;color:white;padding:18px 6%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
+header h2{color:#ffbd39}nav{display:flex;flex-wrap:wrap;gap:7px}
+nav button{background:transparent;border:0;color:white;font-weight:bold;padding:9px;cursor:pointer;font-size:15px}
+nav button:hover,nav button.active{color:#ffbd39}
+.hero{min-height:430px;background:linear-gradient(#0009,#0009),url("https://images.unsplash.com/photo-1461896836934-ffe607ba8211?w=1600");background-size:cover;background-position:center;display:flex;align-items:center;justify-content:center;text-align:center;color:white;padding:30px}
+.hero h1{font-size:clamp(30px,6vw,48px);margin-bottom:18px}.hero p{font-size:19px;margin:12px 0}
+.btn{display:inline-block;background:#ffbd39;color:#101d35;padding:13px 24px;border:0;border-radius:5px;text-decoration:none;font-weight:bold;cursor:pointer;margin-top:12px}
+section{padding:55px 8%;min-height:55vh}.page-title{text-align:center;color:#101d35;font-size:32px;margin-bottom:28px}
+.about{text-align:center;line-height:1.8;max-width:900px;margin:auto}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:22px}
+.card{background:white;padding:20px;text-align:center;border-radius:12px;box-shadow:0 4px 12px #0001}
+.card img{width:100%;height:155px;object-fit:cover;border-radius:8px;margin-bottom:12px}
+.card h3{color:#15315a;margin:8px}.events{background:#e8eef7}
+.event{background:white;padding:20px;margin:14px auto;max-width:800px;border-left:5px solid #ffbd39;border-radius:6px}
+form{background:white;max-width:600px;margin:auto;padding:26px;border-radius:12px;box-shadow:0 4px 15px #0001}
+form label{font-weight:bold;display:block;margin-top:10px}
+form input,form select,form textarea{width:100%;padding:13px;margin:8px 0 12px;border:1px solid #ccc;border-radius:5px}
+form button{width:100%;font-size:16px}#message{text-align:center;color:green;margin-top:14px;font-weight:bold}
+.contact{text-align:center;line-height:2}.contact a{color:#174b91}
+footer{background:#101d35;color:white;text-align:center;padding:22px;line-height:1.7}
+.page{display:none}.page.active{display:block}.center{text-align:center}
+@media(max-width:650px){header{justify-content:center;text-align:center}nav{justify-content:center}nav button{font-size:14px;padding:7px}.hero{min-height:380px}}
